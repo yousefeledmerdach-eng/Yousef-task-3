@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التحقق من نتيجة الطالب</title>
+    <style>
+        body {
+            background-color: black;
+            font-family: "Cairo", sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            color: azure;
+            font-size: 36px;
+            text-decoration: underline;
+        }
+
+        h2 {
+            text-transform: uppercase;
+            letter-spacing: 5px;
+        }
+
+        p {
+            color: brown;
+            font-size: 20px;
+            line-height: 1.5;
+            width: 60%;
+            padding: 15px;
+            margin: 20px auto;
+            border: 2px solid blanchedalmond;
+            border-radius: 10px;
+            box-shadow: 0 2px gray;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>التحقق من نتيجة الطالب</h1>
+
+    <button onclick="sayhello()">اضغط للترحيب</button>
+    <br><br>
+
+    <input type="number" id="score" placeholder="أدخل الدرجة من 100">
+    <button onclick="checkgrade()">اعرف النتيجة</button>
+
+    <p id="result">النتيجة: </p>
+
+    <script>
+        function sayhello() {
+            alert("أهلاً وسهلاً في صفحة النتيجة");
+        }
+
+        function checkgrade() {
+            let degree = Number(document
+                
